@@ -1,0 +1,95 @@
+/* Language Selector Styles - Figma Aligned Dropdown */
+
+.language-selector {
+  position: relative;
+  display: inline-block;
+  margin: 12px auto;
+  text-align: center;
+}
+
+.lang-toggle {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1f2937;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  min-width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lang-toggle:hover {
+  border-color: #2e7d32;
+  background: #f9fafb;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.lang-toggle:active {
+  transform: scale(0.98);
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  z-index: 1000;
+  min-width: 140px;
+  border: 1px solid #e5e7eb;
+}
+
+.lang-option {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #1f2937;
+  font-weight: 500;
+  transition: background 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lang-option:hover {
+  background: #e8f5e9;
+}
+
+.lang-option.active {
+  background: #f1f8f2;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.lang-option .check {
+  font-size: 1rem;
+  color: #2e7d32;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .lang-toggle {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    min-width: 120px;
+  }
+
+  .lang-dropdown {
+    min-width: 120px;
+  }
+
+  .lang-option {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+}

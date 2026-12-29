@@ -1,0 +1,424 @@
+.listing-details-page {
+    position: relative;
+    padding-bottom: 60px;
+    animation: fadeIn 0.35s ease-out;
+}
+
+/* ... existing keyframes ... */
+
+/* Back Button - Green Pill Style */
+.back-button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+    transition: all 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 10;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details-layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 30px;
+}
+
+/* Main Content Card */
+.details-header-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.image-wrapper {
+    position: relative;
+    height: 400px;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+}
+
+.category-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(46, 125, 50, 0.9);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.header-info {
+    padding: 30px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.title-row h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1a202c;
+    margin: 0;
+}
+
+.stock-badge {
+    background: #f0fdf4;
+    color: #166534;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dcfce7;
+}
+
+.stock-badge .dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
+    }
+
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    }
+}
+
+.spec-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.spec-badge {
+    background: #f7fafc;
+    color: #4a5568;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+.spec-badge.moisture {
+    background: #ebf8ff;
+    color: #2b6cb0;
+    border-color: #bee3f8;
+}
+
+.location-row {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.loc-icon {
+    font-size: 24px;
+}
+
+.loc-text {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.loc-state {
+    font-size: 14px;
+    color: #718096;
+}
+
+.description-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+.description-card h3 {
+    margin-top: 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #2d3748;
+}
+
+.description-card p {
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.cert-tags {
+    display: flex;
+    gap: 10px;
+}
+
+.cert-tag {
+    background: #fff9db;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Sidebar Styling */
+.price-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 100px;
+    margin-bottom: 25px;
+}
+
+.price-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: #a0aec0;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+}
+
+.price-main {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2e7d32;
+}
+
+.amount {
+    font-size: 42px;
+    font-weight: 800;
+    color: #1a202c;
+}
+
+.unit {
+    font-size: 16px;
+    color: #718096;
+    font-weight: 600;
+}
+
+.negotiable-tag {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2e7d32;
+    background: #e6f4ea;
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.buy-now-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.3);
+    transition: all 0.2s;
+    margin-bottom: 12px;
+}
+
+.buy-now-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(46, 125, 50, 0.4);
+}
+
+.negotiate-btn {
+    width: 100%;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.25);
+    transition: all 0.2s;
+}
+
+.negotiate-btn:hover {
+    background: #1b5e20;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(46, 125, 50, 0.35);
+}
+
+.lot-estimate {
+    font-size: 0.9rem;
+    color: #475569;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.lot-estimate strong {
+    color: #0f172a;
+}
+
+.negotiate-btn.secondary {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1.5px solid #86efac;
+    box-shadow: none;
+}
+
+.negotiate-btn.secondary:hover {
+    background: #dcfce7;
+    box-shadow: 0 6px 14px rgba(22, 163, 74, 0.14);
+}
+
+.trust-sidebar-section {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px dashed #cbd5e0;
+}
+
+.trust-sidebar-section h4 {
+    margin-top: 0;
+    font-size: 16px;
+    font-weight: 800;
+    color: #4a5568;
+    margin-bottom: 15px;
+}
+
+.trust-mini-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mini-rating {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.mini-rating .stars {
+    font-weight: 800;
+    color: #2d3748;
+}
+
+.mini-rating .count {
+    color: #a0aec0;
+}
+
+.mini-badges,
+.mini-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.mini-badge {
+    background: #e6f4ea;
+    color: #22c55e;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.mini-tag {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Back button styles moved to top of file for absolute positioning */
+
+.back-button:hover {
+    background: #1b5e20;
+    transform: translateX(-5px);
+    box-shadow: 0 6px 18px rgba(46, 125, 50, 0.35);
+}
+
+@media (max-width: 1024px) {
+    .details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .price-card {
+        position: static;
+    }
+}
